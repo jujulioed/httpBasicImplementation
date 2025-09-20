@@ -1,0 +1,17 @@
+package com.jujulioed.springSecurity.springSecutiry.controllers;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HttpController {
+    @GetMapping("/public")
+    public String publicRoute() {
+        return "<h1>Rota pública</h1>";
+    }
+
+    @GetMapping("/private")
+    public String privateRoute() {
+        return "<h1>Rota privada</h1>";
+    }
+}
